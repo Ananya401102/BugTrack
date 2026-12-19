@@ -119,16 +119,16 @@ The generated code was independently reviewed, and functionality was verified th
 
 ## Screenshots
 
-###Registration
+##Registration
 ![Registration](screenshots/Registration.png)
 
-###Login
+##Login
 ![Login](screenshots/Login.png)
 
-###Dasboard
+##Dasboard
 ![Dashboard](screenshots/Dashboard.png)
 
-###Bug Management
+##Bug Management
 ![Bug Management](screenshots/Bugs.png)
 ## GitHub Repository
 [BugTrack – GitHub](https://github.com/Ananya401102/BugTrack)
