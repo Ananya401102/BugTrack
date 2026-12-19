@@ -117,6 +117,18 @@ The generated code was independently reviewed, and functionality was verified th
 - JWT is currently stored in local storage, which has an XSS exposure risk.
 - Bug search is performed on the frontend.
 
+## Screenshots
 
+###Registration
+![Registration](screenshots/Registration.png)
+
+###Login
+![Login](screenshots/Login.png)
+
+###Dasboard
+![Dashboard](screenshots/Dashboard.png)
+
+###Bug Management
+![Bug Management](screenshots/Bugs.png)
 ## GitHub Repository
 [BugTrack – GitHub](https://github.com/Ananya401102/BugTrack)
