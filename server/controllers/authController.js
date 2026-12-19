@@ -118,4 +118,22 @@ const login = async (req, res) => {
   }
 };
 
-module.exports = { register, login };
+const getCurrentUser = async (req, res, next) => {
+  try {
+    if (!req.user) {
+      return res.status(401).json({ message: 'Authentication required' });
+    }
+
+    const user = req.user.toObject();
+    delete user.password;
+
+    return res.status(200).json({
+      message: 'Current user retrieved successfully',
+      user,
+    });
+  } catch (error) {
+    return next(error);
+  }
+};
+
+module.exports = { register, login, getCurrentUser };
